@@ -2,3 +2,13 @@
 from master
 
 from branch
+
+ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+
+cat ~/.ssh/id_rsa.pub
+
+git remote set-url origin git@github.com:mahes359/CA3203.git
+
+ssh -T git@github.com
+
+git push -u origin main
