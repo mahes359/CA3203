@@ -1,1 +1,1 @@
-edited from student B
+conflict changes on student B
